@@ -1,3 +1,10 @@
 passphrases.json
 build/
 .DS_Store
+
+# Working documents. These must never be committed: GitHub Pages serves
+# repository files publicly even from a private repo, and these carry bank
+# account numbers, supplier names and the full chart of accounts.
+*.xlsx
+*.xls
+*.csv
